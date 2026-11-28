@@ -2,9 +2,9 @@
   "mode": "paper",
   "market": "kraken",
   "symbol": "XBTUSD",
-  "last_updated": 1795905914,
+  "last_updated": 1795906816,
   "last_signal": "HOLD",
-  "current_price": 59320.8,
+  "current_price": 59368.0,
   "capital": 8.996897678448224,
   "starting_capital": 10.0,
   "daily_pnl": 0.0,
@@ -33,11 +33,6 @@
     "[2026-11-09 21:15:16 UTC] ERROR: 503 Server Error: Service Unavailable for url: https://api.kraken.com/0/public/Ticker?pair=XBTUSD"
   ],
   "price_history": [
-    {
-      "t": 1795734017,
-      "price": 60421.8,
-      "signal": "HOLD"
-    },
     {
       "t": 1795737616,
       "price": 60488.2,
@@ -272,7 +267,12 @@
       "t": 1795903218,
       "price": 59310.9,
       "signal": "HOLD"
+    },
+    {
+      "t": 1795906816,
+      "price": 59368.0,
+      "signal": "HOLD"
     }
   ],
-  "run_count": 6970
+  "run_count": 6971
 }
