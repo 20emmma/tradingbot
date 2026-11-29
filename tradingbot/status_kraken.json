@@ -2,9 +2,9 @@
   "mode": "paper",
   "market": "kraken",
   "symbol": "XBTUSD",
-  "last_updated": 1795985115,
+  "last_updated": 1795986018,
   "last_signal": "HOLD",
-  "current_price": 60146.7,
+  "current_price": 60117.3,
   "capital": 8.942339779459429,
   "starting_capital": 10.0,
   "daily_pnl": -0.054557898988795164,
@@ -37,11 +37,6 @@
     "[2026-11-14 05:00:24 UTC] ERROR: HTTPSConnectionPool(host='api.kraken.com', port=443): Read timed out. (read timeout=10)"
   ],
   "price_history": [
-    {
-      "t": 1795813217,
-      "price": 59764.7,
-      "signal": "HOLD"
-    },
     {
       "t": 1795816816,
       "price": 59727.8,
@@ -276,7 +271,12 @@
       "t": 1795982420,
       "price": 60420.6,
       "signal": "HOLD"
+    },
+    {
+      "t": 1795986018,
+      "price": 60117.3,
+      "signal": "HOLD"
     }
   ],
-  "run_count": 7058
+  "run_count": 7059
 }
