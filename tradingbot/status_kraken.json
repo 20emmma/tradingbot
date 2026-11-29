@@ -2,9 +2,9 @@
   "mode": "paper",
   "market": "kraken",
   "symbol": "XBTUSD",
-  "last_updated": 1795941017,
+  "last_updated": 1795941916,
   "last_signal": "SELL",
-  "current_price": 58810.6,
+  "current_price": 58738.6,
   "capital": 8.942339779459429,
   "starting_capital": 10.0,
   "daily_pnl": -0.054557898988795164,
@@ -274,5 +274,5 @@
       "signal": "SELL"
     }
   ],
-  "run_count": 7009
+  "run_count": 7010
 }
