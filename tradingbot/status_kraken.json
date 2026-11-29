@@ -2,19 +2,16 @@
   "mode": "paper",
   "market": "kraken",
   "symbol": "XBTUSD",
-  "last_updated": 1795938323,
-  "last_signal": "HOLD",
-  "current_price": 59461.0,
-  "capital": 8.996897678448224,
+  "last_updated": 1795939217,
+  "last_signal": "SELL",
+  "current_price": 59319.0,
+  "capital": 8.942339779459429,
   "starting_capital": 10.0,
-  "daily_pnl": 0.0,
+  "daily_pnl": -0.054557898988795164,
   "trading_halted_today": false,
-  "open_position": {
-    "side": "buy",
-    "entry_price": 59525.2,
-    "notional_usd": 8.996897678448224
-  },
+  "open_position": null,
   "recent_events": [
+    "[2026-11-29 08:00:17 UTC] Closed position via signal: XBTUSD at $59319.0000, PnL $-0.0546",
     "[2026-11-29 06:00:18 UTC] Opened position: XBTUSD at $59525.2000",
     "[2026-11-26 18:00:17 UTC] Closed position via signal: XBTUSD at $60461.1000, PnL $+0.0220",
     "[2026-11-25 21:00:25 UTC] Opened position: XBTUSD at $60157.2000",
@@ -33,15 +30,9 @@
     "[2026-11-15 22:00:15 UTC] Closed position via signal: XBTUSD at $64931.1000, PnL $-0.0809",
     "[2026-11-15 10:00:20 UTC] Opened position: XBTUSD at $65303.9000",
     "[2026-11-14 05:00:24 UTC] ERROR: HTTPSConnectionPool(host='api.kraken.com', port=443): Read timed out. (read timeout=10)",
-    "[2026-11-10 07:00:18 UTC] Closed position via signal: XBTUSD at $74553.2000, PnL $-0.1391",
-    "[2026-11-09 21:30:17 UTC] ERROR: 503 Server Error: Service Unavailable for url: https://api.kraken.com/0/public/Ticker?pair=XBTUSD"
+    "[2026-11-10 07:00:18 UTC] Closed position via signal: XBTUSD at $74553.2000, PnL $-0.1391"
   ],
   "price_history": [
-    {
-      "t": 1795766426,
-      "price": 61577.0,
-      "signal": "HOLD"
-    },
     {
       "t": 1795770019,
       "price": 61654.6,
@@ -276,7 +267,12 @@
       "t": 1795935618,
       "price": 59401.1,
       "signal": "HOLD"
+    },
+    {
+      "t": 1795939217,
+      "price": 59319.0,
+      "signal": "SELL"
     }
   ],
-  "run_count": 7006
+  "run_count": 7007
 }
