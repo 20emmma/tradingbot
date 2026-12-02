@@ -1,9 +1,9 @@
 {
   "capital": 8.824015661897091,
   "starting_capital": 10.0,
-  "day": "2026-12-01",
-  "daily_pnl": -0.003371391799525534,
+  "day": "2026-12-02",
+  "daily_pnl": 0.0,
   "trading_halted_today": false,
   "open_position": null,
-  "last_processed_candle_ts": 1796166000
+  "last_processed_candle_ts": 1796169600
 }
