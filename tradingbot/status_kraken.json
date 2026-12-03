@@ -2,8 +2,8 @@
   "mode": "paper",
   "market": "kraken",
   "symbol": "XBTUSD",
-  "last_updated": 1796331620,
-  "last_signal": "HOLD",
+  "last_updated": 1796332530,
+  "last_signal": "ERROR",
   "current_price": 52760.0,
   "capital": 8.824015661897091,
   "starting_capital": 10.0,
@@ -11,6 +11,7 @@
   "trading_halted_today": false,
   "open_position": null,
   "recent_events": [
+    "[2026-12-03 21:15:30 UTC] ERROR: HTTPSConnectionPool(host='api.kraken.com', port=443): Read timed out. (read timeout=10)",
     "[2026-12-01 22:00:32 UTC] Closed position via signal: XBTUSD at $60320.8000, PnL $-0.0034",
     "[2026-12-01 03:00:29 UTC] Opened position: XBTUSD at $60187.3000",
     "[2026-11-30 09:00:20 UTC] Closed position via signal: XBTUSD at $59462.6000, PnL $-0.1150",
@@ -29,8 +30,7 @@
     "[2026-11-18 04:00:16 UTC] Opened position: XBTUSD at $64323.1000",
     "[2026-11-17 07:00:14 UTC] Closed position via signal: XBTUSD at $64508.0000, PnL $-0.0931",
     "[2026-11-16 20:00:17 UTC] Opened position: XBTUSD at $64969.9000",
-    "[2026-11-16 04:00:20 UTC] Closed position via signal: XBTUSD at $65065.3000, PnL $-0.0610",
-    "[2026-11-16 00:00:15 UTC] Opened position: XBTUSD at $65308.6000"
+    "[2026-11-16 04:00:20 UTC] Closed position via signal: XBTUSD at $65065.3000, PnL $-0.0610"
   ],
   "price_history": [
     {
@@ -274,5 +274,5 @@
       "signal": "HOLD"
     }
   ],
-  "run_count": 7442
+  "run_count": 7443
 }
