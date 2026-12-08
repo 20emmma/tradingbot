@@ -1,13 +1,9 @@
 {
-  "capital": 9.374723648227235,
+  "capital": 9.049156339442982,
   "starting_capital": 10.0,
   "day": "2026-12-08",
-  "daily_pnl": -0.06523903917383898,
+  "daily_pnl": -0.3908063479580919,
   "trading_halted_today": false,
-  "open_position": {
-    "side": "buy",
-    "entry_price": 47817.8,
-    "notional_usd": 9.374723648227235
-  },
-  "last_processed_candle_ts": 1796742000
+  "open_position": null,
+  "last_processed_candle_ts": 1796745600
 }
