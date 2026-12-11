@@ -4,6 +4,10 @@
   "day": "2026-12-11",
   "daily_pnl": 0.0,
   "trading_halted_today": false,
-  "open_position": null,
-  "last_processed_candle_ts": 1797026400
+  "open_position": {
+    "side": "buy",
+    "entry_price": 46756.6,
+    "notional_usd": 9.322442605508972
+  },
+  "last_processed_candle_ts": 1797030000
 }
