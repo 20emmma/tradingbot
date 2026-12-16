@@ -2,9 +2,9 @@
   "mode": "paper",
   "market": "kraken",
   "symbol": "XBTUSD",
-  "last_updated": 1797410712,
+  "last_updated": 1797411617,
   "last_signal": "HOLD",
-  "current_price": 44385.1,
+  "current_price": 44204.4,
   "capital": 9.396248219056787,
   "starting_capital": 10.0,
   "daily_pnl": -0.11529519181613032,
@@ -33,11 +33,6 @@
     "[2026-11-26 18:00:17 UTC] Closed position via signal: XBTUSD at $60461.1000, PnL $+0.0220"
   ],
   "price_history": [
-    {
-      "t": 1797238817,
-      "price": 46971.3,
-      "signal": "HOLD"
-    },
     {
       "t": 1797242425,
       "price": 46800.1,
@@ -272,7 +267,12 @@
       "t": 1797408018,
       "price": 44500.3,
       "signal": "HOLD"
+    },
+    {
+      "t": 1797411617,
+      "price": 44204.4,
+      "signal": "HOLD"
     }
   ],
-  "run_count": 8639
+  "run_count": 8640
 }
