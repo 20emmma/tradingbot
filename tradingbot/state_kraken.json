@@ -1,7 +1,7 @@
 {
   "capital": 9.511543410872918,
   "starting_capital": 10.0,
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "daily_pnl": 0.0,
   "trading_halted_today": false,
   "open_position": {
@@ -9,5 +9,5 @@
     "entry_price": 44971.4,
     "notional_usd": 9.511543410872918
   },
-  "last_processed_candle_ts": 1797375600
+  "last_processed_candle_ts": 1797379200
 }
